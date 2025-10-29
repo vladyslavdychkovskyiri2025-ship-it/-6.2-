@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  6.2 рек.cpp
+     Creating library C:\Users\Vlad\source\repos\лаба 6.2 рек\x64\Debug\6.2 рек.lib and object C:\Users\Vlad\source\repos\лаба 6.2 рек\x64\Debug\6.2 рек.exp
+LINK : warning LNK4232: name 6.2 рек.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  6.2 рек.vcxproj -> C:\Users\Vlad\source\repos\лаба 6.2 рек\x64\Debug\6.2 рек.dll
